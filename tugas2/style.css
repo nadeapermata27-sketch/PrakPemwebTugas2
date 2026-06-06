@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #a567e3;
+    color: #333;
+    line-height: 1.6;
+}
+
+header{
+    background: #9408d5;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+header h1{
+    font-size: 30px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 25px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #e9d5ff;
+}
+
+main{
+    width: 85%;
+    margin: 30px auto;
+}
+
+#hero{
+    background: white;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.profile-img{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #9f67d4;
+}
+
+.hero-text h2{
+    color: #6d28d9;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.hero-text p{
+    color: #666;
+}
+
+article,
+section{
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    color: #986dde;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #9333ea;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th,
+table td{
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th{
+    background: #9660c9;
+    color: white;
+}
+
+table tr:nth-child(even){
+    background: #f5edff;
+}
+
+.form-group{
+    margin-bottom: 15px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus{
+    outline: none;
+    border-color: #bb7cf6;
+    box-shadow: 0 0 8px rgba(147,51,234,0.3);
+}
+
+button{
+    background: #a962eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #a161da;
+}
+
+footer{
+    background: #6d28d9;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+    }
+
+    nav ul{
+        margin-top: 15px;
+    }
+
+    #hero{
+        flex-direction: column;
+        text-align: center;
+    }
+}
